@@ -157,7 +157,7 @@
     <name>ВКМ_ДатаНачалаДействия</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ дата начала действия</value>
+      <value>Дата начала действия</value>
     </synonym>
     <type>
       <types>Date</types>
@@ -175,7 +175,7 @@
     <name>ВКМ_ДатаОкончанияДействия</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ дата окончания действия</value>
+      <value>Дата окончания действия</value>
     </synonym>
     <type>
       <types>Date</types>
@@ -193,7 +193,7 @@
     <name>ВКМ_СуммаАбонентскойПлаты</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ сумма абонентской платы</value>
+      <value>Сумма абонентской платы</value>
     </synonym>
     <type>
       <types>Number</types>
@@ -213,7 +213,7 @@
     <name>ВКМ_СтоимостьЧасаРаботы</name>
     <synonym>
       <key>ru</key>
-      <value>ВКМ стоимость часа работы</value>
+      <value>Стоимость часа работы</value>
     </synonym>
     <type>
       <types>Number</types>
