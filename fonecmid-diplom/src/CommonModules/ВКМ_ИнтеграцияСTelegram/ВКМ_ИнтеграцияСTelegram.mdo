@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:CommonModule xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="d410de8d-4a0c-4cea-8a83-b282e09f06f9">
+  <name>ВКМ_ИнтеграцияСTelegram</name>
+  <synonym>
+    <key>ru</key>
+    <value>Интеграция с Telegram</value>
+  </synonym>
+  <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
+</mdclass:CommonModule>

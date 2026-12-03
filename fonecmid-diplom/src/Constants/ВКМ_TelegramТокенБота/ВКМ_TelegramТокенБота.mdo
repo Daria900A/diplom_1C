@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="bba888e3-5f59-4f67-9c72-bbe4c7ce5b7e">
+  <producedTypes>
+    <managerType typeId="17910658-5d69-4578-b34f-fdd4925d3602" valueTypeId="046bc827-bbfd-49a1-b932-aa3552fc5f3a"/>
+    <valueManagerType typeId="0be03ce9-15fa-4ad5-a5b9-069813dec09a" valueTypeId="aec33615-d60e-4ef5-99e1-606f809819e2"/>
+    <valueKeyType typeId="3c4bde29-690e-4156-a0f4-2dd3c6ef8ad6" valueTypeId="f3aac091-0e0a-43df-b51e-be90316a2354"/>
+  </producedTypes>
+  <name>ВКМ_TelegramТокенБота</name>
+  <synonym>
+    <key>ru</key>
+    <value>Токен Telegram-бота</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>
