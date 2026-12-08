@@ -15,4 +15,6 @@
   <content>CommonModule.ВКМ_ИнтеграцияСTelegram</content>
   <content>Catalog.ВКМ_УведомленияTelegram</content>
   <content>ScheduledJob.ВКМ_ОтправкаУведомленийTelegram</content>
+  <content>Constant.НоменклатураАбонентскаяПлата</content>
+  <content>Constant.НоменклатураРаботыСпециалиста</content>
 </mdclass:Subsystem>

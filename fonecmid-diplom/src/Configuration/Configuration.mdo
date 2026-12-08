@@ -1118,6 +1118,8 @@
   <constants>Constant.ХранитьФайлыВТомахНаДиске</constants>
   <constants>Constant.ВКМ_TelegramТокенБота</constants>
   <constants>Constant.ВКМ_TelegramИдентификаторГруппы</constants>
+  <constants>Constant.НоменклатураАбонентскаяПлата</constants>
+  <constants>Constant.НоменклатураРаботыСпециалиста</constants>
   <commonForms>CommonForm.БлокировкаРаботыСВнешнимиРесурсами</commonForms>
   <commonForms>CommonForm.ВводЗначенийСпискомСФлажками</commonForms>
   <commonForms>CommonForm.Вопрос</commonForms>
