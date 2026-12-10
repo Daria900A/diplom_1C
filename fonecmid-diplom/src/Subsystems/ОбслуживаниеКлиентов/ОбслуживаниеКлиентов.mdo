@@ -16,4 +16,5 @@
   <content>Constant.ВКМ_TelegramТокенБота</content>
   <content>CommonModule.ВКМ_ИнтеграцияСTelegram</content>
   <content>Catalog.ВКМ_УведомленияTelegram</content>
+  <content>DataProcessor.ВКМ_МассовоеСозданиеАктов</content>
 </mdclass:Subsystem>

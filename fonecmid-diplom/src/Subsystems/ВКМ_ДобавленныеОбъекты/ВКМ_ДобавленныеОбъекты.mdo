@@ -17,4 +17,6 @@
   <content>ScheduledJob.ВКМ_ОтправкаУведомленийTelegram</content>
   <content>Constant.НоменклатураАбонентскаяПлата</content>
   <content>Constant.НоменклатураРаботыСпециалиста</content>
+  <content>DataProcessor.ВКМ_МассовоеСозданиеАктов</content>
+  <content>Role.ВКМ_МассовоеСозданиеАктов</content>
 </mdclass:Subsystem>
